@@ -10,8 +10,8 @@ Build-Depends:
  x11proto-dev,
  xutils-dev (>= 1:7.5+1),
 Standards-Version: 4.6.2
-Vcs-Git: https://github.com/xlibre-deb/xserver-xlibre-video-fbdev.git
-Vcs-Browser: https://github.com/xlibre-deb/xserver-xlibre-video-fbdev
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-fbdev.git
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-fbdev
 Homepage: https://github.com/X11Libre
 
 Package: xserver-xlibre-video-fbdev
